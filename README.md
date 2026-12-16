@@ -1,4 +1,5 @@
 [![PyPI version](https://img.shields.io/pypi/v/deeppy-ai.svg?color=green)](https://pypi.org/project/deeppy-ai/)
+[![Downloads](https://static.pepy.tech/badge/deeppy-ai)](https://pepy.tech/projects/deeppy-ai)
 
 > ⚠️ **Note: Earlier Version**
 >
